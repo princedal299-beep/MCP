@@ -1,0 +1,48 @@
+2026-08-14 10:01:11,214 | INFO | Logger initialized
+2026-08-14 10:01:11,202 | INFO | Logger initialized
+2026-08-14 10:01:11,256 | INFO | Logger initialized
+2026-08-14 17:03:33,421 | INFO | Logger initialized
+2026-08-14 17:03:37,134 | INFO | Logger initialized
+2026-08-14 17:03:40,995 | INFO | Logger initialized
+2026-08-14 17:04:14,071 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.004 seconds
+============================================================
+2026-08-14 17:04:15,075 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.003 seconds
+============================================================
+2026-08-14 17:04:26,122 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-14 17:05:01,852 | INFO | Tool Requested : get_weather
+2026-08-14 17:05:01,852 | INFO | Authentication successful for tool: get_weather
+2026-08-14 17:05:03,529 | INFO | Weather fetched successfully for Delhi
+2026-08-14 17:05:03,529 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Delhi', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.677 seconds
+============================================================
+2026-08-14 17:06:20,531 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': 'previous-codes', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-14 17:06:20,922 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': './previous-codes', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-15 11:13:06,096 | INFO | Logger initialized
+2026-08-15 11:13:06,109 | INFO | Logger initialized
+2026-08-15 11:13:06,122 | INFO | Logger initialized

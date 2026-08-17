@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "orders-db-server": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\Prince Dal\\Desktop\\chatbot\\MCP\\server_dbex.py"
+      ],
+      "env": {
+        "SERVER_API_KEY": "my-secret-key-123"
+      }
+    },
+    "filesystem": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\Prince Dal\\Desktop\\chatbot\\MCP\\file_system.py"
+      ],
+      "env": {
+        "FILESYSTEM_API_KEY": "my-secret-key-123"
+      }
+    },
+    "weather-server": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\Prince Dal\\Desktop\\chatbot\\MCP\\Weather_api.py"
+      ],
+      "env": {
+        "WEATHER_API_KEY": "my-secret-key-123"
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+2026-07-28 16:22:58,444 | INFO | Logger initialized successfully
+2026-07-28 16:26:29,493 | INFO | Logger initialized
+2026-07-28 16:33:49,726 | INFO | Logger initialized
+2026-07-28 16:34:51,970 | INFO | Logger initialized
+2026-07-28 16:34:52,017 | INFO | Processing request of type ListToolsRequest
+2026-07-28 16:35:19,129 | INFO | Processing request of type CallToolRequest
+2026-07-28 16:35:47,301 | INFO | Processing request of type CallToolRequest
+2026-07-28 16:42:30,232 | INFO | Logger initialized
+2026-07-28 16:42:30,285 | INFO | Processing request of type ListToolsRequest
+2026-07-28 16:42:57,986 | INFO | Processing request of type CallToolRequest
+2026-07-28 16:42:57,987 | INFO | Tool Requested : get_weather
+2026-07-28 16:42:57,987 | INFO | Authentication successful for tool: get_weather
+2026-07-28 16:42:59,464 | INFO | Weather fetched successfully for Delhi
+2026-07-28 16:56:59,983 | INFO | Logger initialized
+2026-07-28 16:57:00,063 | INFO | Processing request of type ListToolsRequest
+2026-07-28 16:57:22,464 | INFO | Processing request of type CallToolRequest
+2026-07-28 16:57:22,466 | INFO | ============================================================
+2026-07-28 16:57:22,466 | INFO | Incoming Request
+2026-07-28 16:57:22,466 | INFO | Tool Name       : get_weather
+2026-07-28 16:57:22,466 | INFO | Arguments       : {'location': 'Guwahati, Assam'}
+2026-07-28 16:57:22,467 | INFO | Tool Requested : get_weather
+2026-07-28 16:57:22,467 | INFO | Authentication successful for tool: get_weather
+2026-07-28 16:57:24,183 | INFO | Weather fetched successfully for Guwahati
+2026-07-28 16:57:24,184 | INFO | Request Status  : SUCCESS
+2026-07-28 16:57:24,184 | INFO | Execution Time  : 1.717 seconds
+2026-07-28 16:57:24,184 | INFO | ============================================================
+2026-07-28 17:17:16,583 | INFO | Logger initialized
+2026-07-28 17:17:23,511 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:17:23,575 | INFO | Logger initialized
+2026-07-28 17:17:23,596 | INFO | Logger initialized
+2026-07-28 17:17:23,629 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:17:23,650 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:17:58,298 | INFO | Processing request of type CallToolRequest
+2026-07-28 17:17:58,301 | INFO | ============================================================
+2026-07-28 17:17:58,302 | INFO | Incoming Request
+2026-07-28 17:17:58,302 | INFO | Tool Name       : list_directory
+2026-07-28 17:17:58,302 | INFO | Arguments       : {'path': '.'}
+2026-07-28 17:17:58,302 | ERROR | Request Failed : name 'logger' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\middlewar.py", line 19, in wrapper
+    response = await func(name, arguments)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\file_system.py", line 217, in call_tool
+    logger.info(f"Tool")
+    ^^^^^^
+NameError: name 'logger' is not defined
+2026-07-28 17:17:58,306 | INFO | Execution Time : 0.001 seconds
+2026-07-28 17:17:58,307 | INFO | ============================================================
+2026-07-28 17:19:55,229 | INFO | Processing request of type CallToolRequest
+2026-07-28 17:19:55,230 | INFO | ============================================================
+2026-07-28 17:19:55,231 | INFO | Incoming Request
+2026-07-28 17:19:55,231 | INFO | Tool Name       : list_all_orders
+2026-07-28 17:19:55,231 | INFO | Arguments       : {}
+2026-07-28 17:19:55,246 | INFO | Request Status  : SUCCESS
+2026-07-28 17:19:55,246 | INFO | Execution Time  : 0.015 seconds
+2026-07-28 17:19:55,246 | INFO | ============================================================
+2026-07-28 17:23:05,212 | INFO | Logger initialized
+2026-07-28 17:24:11,705 | INFO | Processing request of type CallToolRequest
+2026-07-28 17:24:11,708 | INFO | ============================================================
+2026-07-28 17:24:11,709 | INFO | Incoming Request
+2026-07-28 17:24:11,709 | INFO | Tool Name       : list_directory
+2026-07-28 17:24:11,709 | INFO | Arguments       : {'path': '.'}
+2026-07-28 17:24:11,710 | ERROR | Request Failed : name 'logger' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\middlewar.py", line 19, in wrapper
+    response = await func(name, arguments)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\file_system.py", line 217, in call_tool
+    logger.info(f"Tool")
+    ^^^^^^
+NameError: name 'logger' is not defined
+2026-07-28 17:24:11,712 | INFO | Execution Time : 0.002 seconds
+2026-07-28 17:24:11,712 | INFO | ============================================================
+2026-07-28 17:25:34,967 | ERROR | Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+2026-07-28 17:25:35,751 | ERROR | Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+2026-07-28 17:26:10,144 | INFO | Logger initialized
+2026-07-28 17:28:24,990 | INFO | Logger initialized
+2026-07-28 17:28:33,623 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:28:33,646 | INFO | Logger initialized
+2026-07-28 17:28:33,696 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:28:33,744 | INFO | Logger initialized
+2026-07-28 17:28:33,788 | INFO | Processing request of type ListToolsRequest
+2026-07-28 17:29:41,073 | INFO | Processing request of type CallToolRequest
+2026-07-28 17:29:41,076 | INFO | ============================================================
+2026-07-28 17:29:41,077 | INFO | Incoming Request
+2026-07-28 17:29:41,077 | INFO | Tool Name       : list_directory
+2026-07-28 17:29:41,077 | INFO | Arguments       : {'path': '.'}
+2026-07-28 17:29:41,082 | INFO | Request Status  : SUCCESS
+2026-07-28 17:29:41,082 | INFO | Execution Time  : 0.005 seconds
+2026-07-28 17:29:41,082 | INFO | ============================================================
+2026-07-28 18:22:47,184 | INFO | Logger initialized
+2026-07-28 18:22:47,252 | INFO | Processing request of type ListToolsRequest
+2026-07-28 18:23:13,864 | INFO | Processing request of type ListToolsRequest
+2026-07-28 18:23:14,893 | INFO | Processing request of type ListToolsRequest

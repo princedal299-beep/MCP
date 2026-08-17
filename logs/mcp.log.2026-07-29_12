@@ -1,0 +1,95 @@
+2026-07-29 12:23:45,921 | INFO | Logger initialized
+2026-07-29 12:24:07,014 | INFO | Logger initialized
+2026-07-29 12:24:07,152 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:24:07,212 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:24:07,436 | INFO | Logger initialized
+2026-07-29 12:24:07,546 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:24:43,412 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:24:43,418 | INFO | ============================================================
+2026-07-29 12:24:43,418 | INFO | Incoming Request
+2026-07-29 12:24:43,418 | INFO | Tool Name       : add_order
+2026-07-29 12:24:43,419 | INFO | Arguments       : {'customer_name': 'prince', 'status': 'pending', 'total_amount': 5000}
+2026-07-29 12:24:43,442 | INFO | Request Status  : SUCCESS
+2026-07-29 12:24:43,442 | INFO | Execution Time  : 0.024 seconds
+2026-07-29 12:24:43,442 | INFO | ============================================================
+2026-07-29 12:25:05,544 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:25:05,546 | INFO | ============================================================
+2026-07-29 12:25:05,546 | INFO | Incoming Request
+2026-07-29 12:25:05,546 | INFO | Tool Name       : list_all_orders
+2026-07-29 12:25:05,546 | INFO | Arguments       : {}
+2026-07-29 12:25:05,550 | INFO | Request Status  : SUCCESS
+2026-07-29 12:25:05,551 | INFO | Execution Time  : 0.005 seconds
+2026-07-29 12:25:05,551 | INFO | ============================================================
+2026-07-29 12:33:24,818 | INFO | Logger initialized
+2026-07-29 12:33:24,897 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:36:23,249 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:36:23,253 | INFO | Processing request of type ListPromptsRequest
+2026-07-29 12:36:23,257 | INFO | Processing request of type ListResourcesRequest
+2026-07-29 12:36:42,385 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:36:42,389 | INFO | ============================================================
+2026-07-29 12:36:42,389 | INFO | Incoming Request
+2026-07-29 12:36:42,390 | INFO | Tool Name       : get_weather
+2026-07-29 12:36:42,390 | INFO | Arguments       : {'location': 'Jaipur'}
+2026-07-29 12:36:42,390 | INFO | Tool Requested : get_weather
+2026-07-29 12:36:42,390 | WARNING | Unauthorized access to tool get_weather
+2026-07-29 12:36:42,391 | INFO | Request Status  : SUCCESS
+2026-07-29 12:36:42,399 | INFO | Execution Time  : 0.001 seconds
+2026-07-29 12:36:42,400 | INFO | ============================================================
+2026-07-29 12:41:14,900 | INFO | Logger initialized
+2026-07-29 12:41:23,318 | INFO | Logger initialized
+2026-07-29 12:41:23,364 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:41:23,389 | INFO | Logger initialized
+2026-07-29 12:41:23,428 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:41:23,503 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:41:34,526 | INFO | Logger initialized
+2026-07-29 12:41:34,578 | INFO | Processing request of type ListToolsRequest
+2026-07-29 12:41:45,968 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:41:45,971 | INFO | ============================================================
+2026-07-29 12:41:45,971 | INFO | Incoming Request
+2026-07-29 12:41:45,971 | INFO | Tool Name       : get_weather
+2026-07-29 12:41:45,971 | INFO | Arguments       : {'location': 'Jaipur'}
+2026-07-29 12:41:45,971 | INFO | Tool Requested : get_weather
+2026-07-29 12:41:47,742 | INFO | Weather fetched successfully for Jaipur
+2026-07-29 12:41:47,743 | INFO | Request Status  : SUCCESS
+2026-07-29 12:41:47,743 | INFO | Execution Time  : 1.772 seconds
+2026-07-29 12:41:47,743 | INFO | ============================================================
+2026-07-29 12:42:17,004 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:42:17,008 | INFO | ============================================================
+2026-07-29 12:42:17,008 | INFO | Incoming Request
+2026-07-29 12:42:17,008 | INFO | Tool Name       : get_weather
+2026-07-29 12:42:17,009 | INFO | Arguments       : {'location': 'tokyo'}
+2026-07-29 12:42:17,009 | INFO | Tool Requested : get_weather
+2026-07-29 12:42:18,435 | INFO | Weather fetched successfully for Tokyo
+2026-07-29 12:42:18,435 | INFO | Request Status  : SUCCESS
+2026-07-29 12:42:18,436 | INFO | Execution Time  : 1.428 seconds
+2026-07-29 12:42:18,436 | INFO | ============================================================
+2026-07-29 12:42:30,590 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:42:30,593 | INFO | ============================================================
+2026-07-29 12:42:30,593 | INFO | Incoming Request
+2026-07-29 12:42:30,593 | INFO | Tool Name       : get_weather
+2026-07-29 12:42:30,593 | INFO | Arguments       : {'location': 'rawanda'}
+2026-07-29 12:42:30,594 | INFO | Tool Requested : get_weather
+2026-07-29 12:42:32,317 | INFO | Weather fetched successfully for Rawandai
+2026-07-29 12:42:32,317 | INFO | Request Status  : SUCCESS
+2026-07-29 12:42:32,317 | INFO | Execution Time  : 1.724 seconds
+2026-07-29 12:42:32,317 | INFO | ============================================================
+2026-07-29 12:42:45,030 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:42:45,032 | INFO | ============================================================
+2026-07-29 12:42:45,033 | INFO | Incoming Request
+2026-07-29 12:42:45,033 | INFO | Tool Name       : get_weather
+2026-07-29 12:42:45,033 | INFO | Arguments       : {'location': 'Rwanda'}
+2026-07-29 12:42:45,033 | INFO | Tool Requested : get_weather
+2026-07-29 12:42:46,545 | INFO | Weather fetched successfully for Rwanda
+2026-07-29 12:42:46,545 | INFO | Request Status  : SUCCESS
+2026-07-29 12:42:46,545 | INFO | Execution Time  : 1.513 seconds
+2026-07-29 12:42:46,546 | INFO | ============================================================
+2026-07-29 12:42:58,165 | INFO | Processing request of type CallToolRequest
+2026-07-29 12:42:58,167 | INFO | ============================================================
+2026-07-29 12:42:58,167 | INFO | Incoming Request
+2026-07-29 12:42:58,168 | INFO | Tool Name       : get_weather
+2026-07-29 12:42:58,168 | INFO | Arguments       : {'location': 'DRC'}
+2026-07-29 12:42:58,168 | INFO | Tool Requested : get_weather
+2026-07-29 12:42:59,851 | INFO | Weather fetched successfully for Dirico
+2026-07-29 12:42:59,852 | INFO | Request Status  : SUCCESS
+2026-07-29 12:42:59,852 | INFO | Execution Time  : 1.684 seconds
+2026-07-29 12:42:59,852 | INFO | ============================================================

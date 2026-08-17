@@ -1,0 +1,770 @@
+2026-07-30 10:28:34,632 | INFO | Logger initialized
+2026-07-30 10:28:56,615 | INFO | Logger initialized
+2026-07-30 10:28:56,622 | INFO | Logger initialized
+2026-07-30 12:52:54,102 | INFO | Logger initialized
+2026-07-30 12:52:59,688 | INFO | Logger initialized
+2026-07-30 12:53:00,200 | INFO | Logger initialized
+2026-07-30 12:53:35,417 | INFO | Logger initialized
+2026-07-30 12:56:00,078 | INFO | Logger initialized
+2026-07-30 12:58:58,160 | INFO | Logger initialized
+2026-07-30 12:59:28,207 | INFO | Logger initialized
+2026-07-30 13:13:33,018 | INFO | Logger initialized
+2026-07-30 13:13:38,968 | INFO | Logger initialized
+2026-07-30 13:13:39,361 | INFO | Logger initialized
+2026-07-30 13:14:33,590 | INFO | ============================================================
+Tool Name       : list_orders_by_status
+Arguments       : args=() kwargs={'status': 'shipped', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.016 seconds
+============================================================
+2026-07-30 13:15:03,368 | INFO | ============================================================
+Tool Name       : list_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.006 seconds
+============================================================
+2026-07-30 13:24:50,128 | INFO | Logger initialized
+2026-07-31 10:19:43,288 | INFO | Logger initialized
+2026-07-31 10:19:54,781 | INFO | Logger initialized
+2026-07-31 10:19:54,787 | INFO | Logger initialized
+2026-07-31 11:50:28,935 | INFO | Logger initialized
+2026-07-31 11:50:40,321 | INFO | Logger initialized
+2026-07-31 11:50:40,332 | INFO | Logger initialized
+2026-07-31 11:50:59,248 | INFO | ============================================================
+Tool Name       : list_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.014 seconds
+============================================================
+2026-07-31 11:52:51,653 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.004 seconds
+============================================================
+2026-07-31 11:53:30,085 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-07-31 11:55:33,543 | INFO | ============================================================
+Tool Name       : list_orders_by_status
+Arguments       : args=() kwargs={'status': 'shipped', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.010 seconds
+============================================================
+2026-07-31 11:55:52,398 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-07-31 11:58:04,855 | INFO | Logger initialized
+2026-07-31 11:58:11,554 | INFO | Logger initialized
+2026-07-31 11:58:12,063 | INFO | Logger initialized
+2026-07-31 11:58:24,632 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.009 seconds
+============================================================
+2026-07-31 16:01:55,002 | INFO | Logger initialized
+2026-07-31 16:01:55,023 | INFO | Logger initialized
+2026-07-31 16:01:55,198 | INFO | Logger initialized
+2026-07-31 16:14:43,489 | INFO | Logger initialized
+2026-07-31 16:14:43,558 | INFO | Logger initialized
+2026-07-31 16:14:43,948 | INFO | Logger initialized
+2026-07-31 16:15:51,344 | INFO | Logger initialized
+2026-07-31 16:19:40,111 | INFO | Logger initialized
+2026-07-31 16:19:40,183 | INFO | Logger initialized
+2026-07-31 16:19:40,446 | INFO | Logger initialized
+2026-07-31 16:25:25,114 | INFO | Logger initialized
+2026-07-31 16:25:25,121 | INFO | Logger initialized
+2026-07-31 16:25:25,440 | INFO | Logger initialized
+2026-07-31 16:29:25,949 | INFO | Logger initialized
+2026-07-31 16:38:10,592 | INFO | Logger initialized
+2026-07-31 16:38:10,611 | INFO | Logger initialized
+2026-07-31 16:38:10,832 | INFO | Logger initialized
+2026-07-31 16:47:47,495 | INFO | Logger initialized
+2026-07-31 16:48:01,186 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-07-31 16:50:05,042 | INFO | Logger initialized
+2026-07-31 16:50:05,066 | INFO | Logger initialized
+2026-07-31 16:50:05,376 | INFO | Logger initialized
+2026-07-31 16:50:37,658 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-07-31 16:50:42,211 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-07-31 16:50:52,384 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/mnt/user-data/uploads', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-07-31 22:27:39,361 | INFO | Logger initialized
+2026-07-31 22:27:39,377 | INFO | Logger initialized
+2026-07-31 22:27:39,389 | INFO | Logger initialized
+2026-08-01 17:30:29,074 | INFO | Logger initialized
+2026-08-01 17:30:29,186 | INFO | Logger initialized
+2026-08-01 17:30:29,191 | INFO | Logger initialized
+2026-08-02 15:35:09,856 | INFO | Logger initialized
+2026-08-02 15:35:09,857 | INFO | Logger initialized
+2026-08-02 15:35:09,859 | INFO | Logger initialized
+2026-08-02 21:34:01,005 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={}
+Request Status  : SUCCESS
+Execution Time  : 0.011 seconds
+============================================================
+2026-08-02 21:37:24,419 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-02 21:37:29,012 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-02 21:37:34,890 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/home', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-02 21:37:38,216 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/data', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-02 21:37:45,217 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/workspace', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-02 21:37:47,416 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': '/files', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-02 21:49:50,561 | INFO | Logger initialized
+2026-08-02 21:49:50,561 | INFO | Logger initialized
+2026-08-02 21:49:50,900 | INFO | Logger initialized
+2026-08-02 21:50:58,080 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.003 seconds
+============================================================
+2026-08-02 21:59:11,381 | INFO | Logger initialized
+2026-08-02 21:59:11,568 | INFO | Logger initialized
+2026-08-02 21:59:12,094 | INFO | Logger initialized
+2026-08-02 22:00:11,685 | INFO | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 0.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.019 seconds
+============================================================
+2026-08-02 22:01:58,427 | INFO | Logger initialized
+2026-08-02 22:01:58,452 | INFO | Logger initialized
+2026-08-02 22:01:58,609 | INFO | Logger initialized
+2026-08-02 22:02:13,321 | INFO | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 0.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.008 seconds
+============================================================
+2026-08-02 22:08:47,557 | INFO | Logger initialized
+2026-08-02 22:08:47,657 | INFO | Logger initialized
+2026-08-02 22:08:48,097 | INFO | Logger initialized
+2026-08-02 22:09:31,471 | INFO | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 0.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-02 22:13:44,012 | INFO | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 0.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.066 seconds
+============================================================
+2026-08-02 22:16:10,501 | INFO | Logger initialized
+2026-08-02 22:16:10,572 | INFO | Logger initialized
+2026-08-02 22:16:10,900 | INFO | Logger initialized
+2026-08-02 22:16:38,576 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.061 seconds
+============================================================
+2026-08-03 10:33:26,967 | INFO | Logger initialized
+2026-08-03 10:33:26,982 | INFO | Logger initialized
+2026-08-03 10:33:40,783 | INFO | Logger initialized
+2026-08-03 10:33:40,808 | INFO | Logger initialized
+2026-08-03 10:33:41,189 | INFO | Logger initialized
+2026-08-03 11:14:20,488 | INFO | Logger initialized
+2026-08-03 11:14:20,492 | INFO | Logger initialized
+2026-08-03 11:14:20,504 | INFO | Logger initialized
+2026-08-03 11:27:20,224 | INFO | Logger initialized
+2026-08-03 11:27:20,227 | INFO | Logger initialized
+2026-08-03 11:27:20,434 | INFO | Logger initialized
+2026-08-03 11:43:24,383 | INFO | Logger initialized
+2026-08-03 11:43:24,397 | INFO | Logger initialized
+2026-08-03 11:43:24,738 | INFO | Logger initialized
+2026-08-03 13:02:28,998 | INFO | Logger initialized
+2026-08-03 13:02:29,001 | INFO | Logger initialized
+2026-08-03 13:03:38,213 | INFO | Logger initialized
+2026-08-03 13:03:38,214 | INFO | Logger initialized
+2026-08-03 13:03:38,657 | INFO | Logger initialized
+2026-08-03 13:05:04,258 | INFO | Tool Requested : get_weather
+2026-08-03 13:05:04,258 | INFO | Authentication successful for tool: get_weather
+2026-08-03 13:05:05,777 | INFO | Weather fetched successfully for Delhi
+2026-08-03 13:05:05,778 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Delhi, India', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.520 seconds
+============================================================
+2026-08-03 16:05:27,941 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.009 seconds
+============================================================
+2026-08-03 16:05:29,864 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': 'app.py', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-03 16:46:27,148 | INFO | Logger initialized
+2026-08-03 16:46:35,684 | INFO | Logger initialized
+2026-08-03 16:46:38,889 | INFO | Logger initialized
+2026-08-03 16:49:47,564 | INFO | Logger initialized
+2026-08-03 16:49:53,947 | INFO | Logger initialized
+2026-08-03 16:49:57,770 | INFO | Logger initialized
+2026-08-03 16:52:41,975 | INFO | Logger initialized
+2026-08-03 16:52:47,225 | INFO | Logger initialized
+2026-08-03 16:52:49,792 | INFO | Logger initialized
+2026-08-03 16:54:13,625 | INFO | Logger initialized
+2026-08-03 16:54:19,169 | INFO | Logger initialized
+2026-08-03 16:54:21,670 | INFO | Logger initialized
+2026-08-03 16:55:54,123 | INFO | Logger initialized
+2026-08-03 16:55:59,620 | INFO | Logger initialized
+2026-08-03 16:56:02,376 | INFO | Logger initialized
+2026-08-03 17:00:01,803 | INFO | Logger initialized
+2026-08-03 17:00:09,305 | INFO | Logger initialized
+2026-08-03 17:00:12,712 | INFO | Logger initialized
+2026-08-03 17:02:31,824 | INFO | Logger initialized
+2026-08-03 17:02:39,658 | INFO | Logger initialized
+2026-08-03 17:02:42,468 | INFO | Logger initialized
+2026-08-03 17:03:15,558 | INFO | Tool Requested : get_weather
+2026-08-03 17:03:15,558 | WARNING | Unauthorized access to tool get_weather
+2026-08-03 17:03:15,558 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-03 17:03:17,968 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:03:22,569 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': 'config.json', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:04:01,710 | ERROR | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : FAILED (Unauthorized access. Invalid or missing API key.)
+Execution Time  : 0.000 seconds
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\middlewar.py", line 79, in sync_wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 76, in list_all_orders
+    check_auth(api_key)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 27, in check_auth
+    raise PermissionError("Unauthorized access. Invalid or missing API key.")
+PermissionError: Unauthorized access. Invalid or missing API key.
+2026-08-03 17:16:46,771 | INFO | Logger initialized
+2026-08-03 17:16:51,653 | INFO | Logger initialized
+2026-08-03 17:16:53,879 | INFO | Logger initialized
+2026-08-03 17:17:09,418 | INFO | Tool Requested : get_weather
+2026-08-03 17:17:09,419 | WARNING | Unauthorized access to tool get_weather
+2026-08-03 17:17:09,419 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:17:11,029 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:17:15,755 | INFO | ============================================================
+Tool Name       : read_file
+Arguments       : args=() kwargs={'path': 'config.json', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:17:17,974 | ERROR | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 0.0, 'api_key': None}
+Request Status  : FAILED (Unauthorized access. Invalid or missing API key.)
+Execution Time  : 0.000 seconds
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\middlewar.py", line 79, in sync_wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 109, in list_orders_above_amount
+    check_auth(api_key)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 27, in check_auth
+    raise PermissionError("Unauthorized access. Invalid or missing API key.")
+PermissionError: Unauthorized access. Invalid or missing API key.
+2026-08-03 17:17:20,101 | INFO | Tool Requested : get_weather
+2026-08-03 17:17:20,101 | WARNING | Unauthorized access to tool get_weather
+2026-08-03 17:17:20,101 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': 'secret'}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:17:21,488 | INFO | Tool Requested : get_weather
+2026-08-03 17:17:21,488 | WARNING | Unauthorized access to tool get_weather
+2026-08-03 17:17:21,489 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': 'admin'}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-03 17:23:56,075 | INFO | Logger initialized
+2026-08-03 17:24:01,009 | INFO | Logger initialized
+2026-08-03 17:24:03,346 | INFO | Logger initialized
+2026-08-03 17:25:37,553 | INFO | Tool Requested : get_weather
+2026-08-03 17:25:37,553 | WARNING | Unauthorized access to tool get_weather
+2026-08-03 17:25:37,553 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-03 17:25:39,957 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:27:48,099 | INFO | Logger initialized
+2026-08-03 17:28:01,031 | INFO | Logger initialized
+2026-08-03 17:28:07,599 | INFO | Logger initialized
+2026-08-03 17:31:39,582 | INFO | Logger initialized
+2026-08-03 17:31:44,656 | INFO | Logger initialized
+2026-08-03 17:31:47,078 | INFO | Logger initialized
+2026-08-03 17:32:05,212 | ERROR | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : FAILED (Unauthorized access. Invalid or missing API key.)
+Execution Time  : 0.000 seconds
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\middlewar.py", line 79, in sync_wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 37, in get_orders_by_status
+    check_auth(api_key)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Prince Dal\Desktop\chatbot\MCP\server_dbex.py", line 27, in check_auth
+    raise PermissionError("Unauthorized access. Invalid or missing API key.")
+PermissionError: Unauthorized access. Invalid or missing API key.
+2026-08-03 17:32:08,863 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.000 seconds
+============================================================
+2026-08-03 17:33:43,750 | INFO | Logger initialized
+2026-08-03 17:33:48,586 | INFO | Logger initialized
+2026-08-03 17:33:51,003 | INFO | Logger initialized
+2026-08-03 17:36:16,565 | INFO | Logger initialized
+2026-08-03 18:25:31,269 | INFO | Logger initialized
+2026-08-03 18:25:36,532 | INFO | Logger initialized
+2026-08-03 18:25:38,894 | INFO | Logger initialized
+2026-08-03 18:27:22,089 | INFO | Logger initialized
+2026-08-03 18:27:27,214 | INFO | Logger initialized
+2026-08-03 18:27:29,538 | INFO | Logger initialized
+2026-08-03 18:29:24,736 | INFO | Logger initialized
+2026-08-03 18:29:29,682 | INFO | Logger initialized
+2026-08-03 18:29:31,891 | INFO | Logger initialized
+2026-08-03 18:33:38,767 | INFO | Logger initialized
+2026-08-03 18:33:43,884 | INFO | Logger initialized
+2026-08-03 18:33:46,707 | INFO | Logger initialized
+2026-08-03 18:35:43,500 | INFO | Logger initialized
+2026-08-03 18:35:48,360 | INFO | Logger initialized
+2026-08-03 18:35:50,922 | INFO | Logger initialized
+2026-08-03 18:40:29,031 | INFO | Logger initialized
+2026-08-03 18:40:29,128 | INFO | Logger initialized
+2026-08-03 18:40:29,133 | INFO | Logger initialized
+2026-08-03 18:41:17,750 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.014 seconds
+============================================================
+2026-08-03 18:41:44,558 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.008 seconds
+============================================================
+2026-08-04 11:45:30,013 | INFO | Logger initialized
+2026-08-04 11:45:30,015 | INFO | Logger initialized
+2026-08-04 11:45:30,017 | INFO | Logger initialized
+2026-08-04 15:16:12,023 | INFO | Logger initialized
+2026-08-04 15:16:14,366 | INFO | Logger initialized
+2026-08-04 15:16:17,371 | INFO | Logger initialized
+2026-08-04 15:20:09,825 | INFO | Logger initialized
+2026-08-04 15:20:12,338 | INFO | Logger initialized
+2026-08-04 15:20:14,792 | INFO | Logger initialized
+2026-08-04 15:20:37,173 | INFO | Tool Requested : get_weather
+2026-08-04 15:20:37,173 | INFO | Authentication successful for tool: get_weather
+2026-08-04 15:20:38,663 | INFO | Weather fetched successfully for Jaipur
+2026-08-04 15:20:38,663 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.491 seconds
+============================================================
+2026-08-04 15:20:54,653 | INFO | Tool Requested : get_weather
+2026-08-04 15:20:54,653 | INFO | Authentication successful for tool: get_weather
+2026-08-04 15:20:55,980 | INFO | Weather fetched successfully for Delhi
+2026-08-04 15:20:55,980 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Delhi', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.327 seconds
+============================================================
+2026-08-04 15:21:32,955 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.005 seconds
+============================================================
+2026-08-04 15:21:56,283 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'delivered', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-04 15:26:25,033 | INFO | Logger initialized
+2026-08-04 15:26:28,063 | INFO | Logger initialized
+2026-08-04 15:26:31,101 | INFO | Logger initialized
+2026-08-04 15:35:00,737 | INFO | Logger initialized
+2026-08-04 15:35:03,897 | INFO | Logger initialized
+2026-08-04 15:35:06,806 | INFO | Logger initialized
+2026-08-04 15:57:15,677 | INFO | Logger initialized
+2026-08-04 15:57:18,121 | INFO | Logger initialized
+2026-08-04 15:57:20,595 | INFO | Logger initialized
+2026-08-04 15:58:50,159 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.006 seconds
+============================================================
+2026-08-04 15:59:37,855 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.005 seconds
+============================================================
+2026-08-04 16:00:04,548 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:00:05,325 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': './allowed_folder/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:00:06,597 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.003 seconds
+============================================================
+2026-08-04 16:01:12,397 | INFO | Logger initialized
+2026-08-04 16:01:14,846 | INFO | Logger initialized
+2026-08-04 16:01:17,331 | INFO | Logger initialized
+2026-08-04 16:01:46,107 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': 'https://github.com/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:02:17,180 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-04 16:02:50,856 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.008 seconds
+============================================================
+2026-08-04 16:03:33,732 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/filesystem/mcp/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-04 16:03:34,427 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/filesystem/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:04:38,492 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': './mcp/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-04 16:05:17,966 | INFO | Logger initialized
+2026-08-04 16:05:20,682 | INFO | Logger initialized
+2026-08-04 16:05:23,407 | INFO | Logger initialized
+2026-08-04 16:06:02,544 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-04 16:06:09,756 | INFO | ============================================================
+Tool Name       : list_orders_above_amount
+Arguments       : args=() kwargs={'amount': 1000.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-04 16:11:05,825 | INFO | Logger initialized
+2026-08-04 16:11:08,965 | INFO | Logger initialized
+2026-08-04 16:11:12,178 | INFO | Logger initialized
+2026-08-04 16:12:04,471 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:12:04,933 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': './allowed_directory/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-04 16:12:47,247 | INFO | Logger initialized
+2026-08-04 16:12:50,211 | INFO | Logger initialized
+2026-08-04 16:12:53,176 | INFO | Logger initialized
+2026-08-04 16:13:01,204 | INFO | Tool Requested : get_weather
+2026-08-04 16:13:01,204 | INFO | Authentication successful for tool: get_weather
+2026-08-04 16:13:02,715 | INFO | Weather fetched successfully for France
+2026-08-04 16:13:02,715 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'France', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.511 seconds
+============================================================
+2026-08-04 16:13:18,834 | INFO | Tool Requested : get_weather
+2026-08-04 16:13:18,834 | INFO | Authentication successful for tool: get_weather
+2026-08-04 16:13:20,205 | INFO | Weather fetched successfully for Jaipur
+2026-08-04 16:13:20,205 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.371 seconds
+============================================================
+2026-08-04 16:51:21,003 | INFO | Logger initialized
+2026-08-04 16:51:24,154 | INFO | Logger initialized
+2026-08-04 16:51:27,292 | INFO | Logger initialized
+2026-08-04 18:12:37,173 | INFO | Logger initialized
+2026-08-04 18:14:01,094 | INFO | Logger initialized
+2026-08-04 18:26:15,690 | INFO | Logger initialized
+2026-08-04 18:38:17,273 | INFO | Logger initialized
+2026-08-04 19:13:20,712 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.026 seconds
+============================================================
+2026-08-05 10:16:01,570 | INFO | Logger initialized
+2026-08-05 10:17:02,659 | INFO | Logger initialized
+2026-08-05 10:54:56,409 | INFO | Logger initialized
+2026-08-05 10:54:59,385 | INFO | Logger initialized
+2026-08-05 10:55:02,602 | INFO | Logger initialized
+2026-08-05 10:58:00,054 | INFO | Logger initialized
+2026-08-05 10:58:03,155 | INFO | Logger initialized
+2026-08-05 10:58:06,022 | INFO | Logger initialized
+2026-08-05 10:58:12,481 | INFO | Tool Requested : get_weather
+2026-08-05 10:58:12,481 | INFO | Authentication successful for tool: get_weather
+2026-08-05 10:58:14,012 | INFO | Weather fetched successfully for London
+2026-08-05 10:58:14,012 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'London', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.531 seconds
+============================================================
+2026-08-05 10:58:14,543 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.006 seconds
+============================================================
+2026-08-05 10:58:14,555 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/home/user/Documents', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-05 11:04:25,655 | INFO | Logger initialized
+2026-08-05 11:04:28,105 | INFO | Logger initialized
+2026-08-05 11:04:30,400 | INFO | Logger initialized
+2026-08-05 11:04:52,605 | INFO | Tool Requested : get_weather
+2026-08-05 11:04:52,606 | INFO | Authentication successful for tool: get_weather
+2026-08-05 11:04:54,053 | INFO | Weather fetched successfully for Jaipur
+2026-08-05 11:04:54,054 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Jaipur', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.448 seconds
+============================================================
+2026-08-05 11:05:18,966 | INFO | Tool Requested : get_weather
+2026-08-05 11:05:18,966 | INFO | Authentication successful for tool: get_weather
+2026-08-05 11:05:20,466 | INFO | Weather fetched successfully for Delhi
+2026-08-05 11:05:20,467 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Delhi', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.501 seconds
+============================================================
+2026-08-05 11:05:40,386 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/home/user/Documents', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-08-05 11:06:07,228 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-05 11:06:21,144 | INFO | ============================================================
+Tool Name       : get_orders_by_status
+Arguments       : args=() kwargs={'status': 'pending', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-05 11:06:51,034 | INFO | ============================================================
+Tool Name       : add_order
+Arguments       : args=() kwargs={'customer_name': 'Rohit', 'status': 'delivered', 'total_amount': 2000.0, 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.024 seconds
+============================================================
+2026-08-05 11:07:02,417 | INFO | ============================================================
+Tool Name       : list_all_orders
+Arguments       : args=() kwargs={'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.007 seconds
+============================================================
+2026-08-05 11:15:25,976 | INFO | Logger initialized
+2026-08-05 11:15:29,232 | INFO | Logger initialized
+2026-08-05 11:15:32,054 | INFO | Logger initialized
+2026-08-05 11:16:34,010 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
+2026-08-05 11:16:34,905 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.004 seconds
+============================================================
+2026-08-05 12:26:36,294 | INFO | Logger initialized
+2026-08-05 12:26:44,282 | INFO | Logger initialized
+2026-08-05 12:26:49,734 | INFO | Logger initialized
+2026-08-05 13:22:47,226 | INFO | Logger initialized
+2026-08-05 13:22:50,057 | INFO | Logger initialized
+2026-08-05 13:22:53,338 | INFO | Logger initialized
+2026-08-05 13:23:39,599 | INFO | Tool Requested : get_weather
+2026-08-05 13:23:39,600 | INFO | Authentication successful for tool: get_weather
+2026-08-05 13:23:41,111 | INFO | Weather fetched successfully for Greece
+2026-08-05 13:23:41,112 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Greece', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.512 seconds
+============================================================
+2026-08-05 13:23:54,457 | INFO | Tool Requested : get_weather
+2026-08-05 13:23:54,457 | INFO | Authentication successful for tool: get_weather
+2026-08-05 13:23:55,869 | INFO | Weather fetched successfully for Delhi
+2026-08-05 13:23:55,869 | INFO | ============================================================
+Tool Name       : get_weather
+Arguments       : args=() kwargs={'location': 'Delhi', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 1.413 seconds
+============================================================
+2026-08-05 14:35:28,646 | INFO | Logger initialized
+2026-08-05 14:35:28,744 | INFO | Logger initialized
+2026-08-05 14:35:28,745 | INFO | Logger initialized
+2026-08-05 14:52:17,988 | INFO | Logger initialized
+2026-08-05 14:52:20,617 | INFO | Logger initialized
+2026-08-05 14:52:23,484 | INFO | Logger initialized
+2026-08-05 14:52:52,337 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.003 seconds
+============================================================
+2026-08-05 20:51:43,430 | INFO | Logger initialized
+2026-08-05 20:51:43,442 | INFO | Logger initialized
+2026-08-05 20:51:43,446 | INFO | Logger initialized
+2026-08-06 09:55:46,212 | INFO | Logger initialized
+2026-08-06 09:55:46,212 | INFO | Logger initialized
+2026-08-06 09:55:46,240 | INFO | Logger initialized
+2026-08-06 18:44:35,945 | INFO | Logger initialized
+2026-08-06 18:44:35,954 | INFO | Logger initialized
+2026-08-06 18:44:35,959 | INFO | Logger initialized
+2026-08-07 09:54:50,916 | INFO | Logger initialized
+2026-08-07 09:54:50,920 | INFO | Logger initialized
+2026-08-07 09:54:50,923 | INFO | Logger initialized

@@ -1,0 +1,27 @@
+2026-07-29 14:49:29,287 | INFO | Logger initialized
+2026-07-29 14:49:36,172 | INFO | Logger initialized
+2026-07-29 14:49:36,320 | INFO | Logger initialized
+2026-07-29 15:31:03,351 | INFO | Logger initialized
+2026-07-29 15:31:09,246 | INFO | Logger initialized
+2026-07-29 15:31:09,899 | INFO | Logger initialized
+2026-07-29 15:36:20,860 | INFO | Logger initialized
+2026-07-29 15:36:26,169 | INFO | Logger initialized
+2026-07-29 15:36:26,620 | INFO | Logger initialized
+2026-07-29 15:55:29,725 | INFO | Logger initialized
+2026-07-29 15:55:34,853 | INFO | Logger initialized
+2026-07-29 15:55:35,238 | INFO | Logger initialized
+2026-07-29 16:18:32,843 | INFO | Logger initialized
+2026-07-29 16:18:38,536 | INFO | Logger initialized
+2026-07-29 16:18:39,090 | INFO | Logger initialized
+2026-07-29 16:20:22,108 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '/', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.001 seconds
+============================================================
+2026-07-29 16:20:27,660 | INFO | ============================================================
+Tool Name       : list_directory
+Arguments       : args=() kwargs={'path': '.', 'api_key': None}
+Request Status  : SUCCESS
+Execution Time  : 0.002 seconds
+============================================================
